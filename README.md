@@ -1,5 +1,7 @@
 # Earnup
 
+**Live app:** https://keckinq.github.io/earnup/
+
 Earnup is a hosted research app for automatable earning platforms.
 
 It includes:
