@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="icon.svg" type="image/svg+xml"/>
+<link rel="manifest" href="manifest.json"/>
+<meta name="theme-color" content="#c9a227"/>
+<title>Earnup — Automatable Earning Apps Research</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Apps Muse can run for you — like Dreamstime, but everywhere else</h1><span class='badge'>Expanded edition · 48 new routes added</span>
+<p class="lede">120 routes checked and expanded on Dec 31, 2026: what can be automated end-to-end (upload, metadata, pricing, submit, syndication), how each pays, and where AI content or bots are banned. Now with music distribution, beats, video syndication, courses, templates, 3D marketplaces, datasets, voice licensing and full step-by-step pathways that stack one piece of work across 3–8 payouts. Resale marketplaces you already use — Depop, Vinted, Poshmark, Mercari, eBay, Whatnot — were excluded on purpose.</p>
+<p class="meta">Method: web-index research only — no logged-in dashboard was opened, so every entry is flagged <strong>index</strong>, not verified live. Rates are as published / reported in Dec 2026 sources cited per card. Several rates change Jan 1, 2027 — check the contributor portal before a large batch. Dreamstime is your existing pipeline, listed as baseline only.</p>
+<div class="stats"><span class="stat"><b>120</b> routes + Dreamstime baseline</span><span class="stat"><b>10</b> hands-off shortlist</span><span class="stat"><b>10</b> stackable pathways</span><span class="stat"><b>6</b> starter stacks by goal</span><span class="stat"><b>9</b> closed / paused — do not start</span><span class="stat"><b>2</b> explicit automation bans</span></div><nav class="nav" aria-label="Jump to section"><a href="#checker">Route checker</a><a href="#top10-section">Top 10</a><a href="#pathways">Pathways</a><a href="#planner">Plan a pathway</a><a href="#stacks">Starter stacks</a><a href="#compare">Comparisons</a><a href="#builder">Income builder</a><a href="#directory">Full directory</a></nav>
+</header>
+
+<div class="alerts">
+<div class="alert red"><strong>⛔ Do not start</strong><p>Spring/Teespring closed Oct 28, 2026 · EyeEm closed Jan 16, 2026 · Lemon Squeezy closed to new sign-ups, payments end Mar 31, 2027 · Envato Market paused new authors · Motion Array &amp; Artlist/Epidemic closed to new artists when checked Oct 2026 · The Hungry JPEG likely defunct.</p></div>
+<div class="alert gold"><strong>AI split — decisive filter</strong><p><b>Allow labelled AI:</b> Adobe Stock, Dreamstime, 123RF, Vecteezy, Freepik/Magnific, Creative Fabrica / Creative Market (with disclosure). <b>Ban contributor AI:</b> Shutterstock, Getty/iStock, Alamy, Pond5, Depositphotos, Storyblocks. Do not route AI files to the second group.</p></div>
+<div class="alert"><strong>Automation bans found</strong><p><b>Redbubble:</b> automated uploading without written permission is not allowed. <b>Etsy:</b> bot-generated listings with no human involvement banned Oct 2026; Dec 2026 Terms reserve the right to block Automated Agents. For all other platforms, <b>no explicit ban found</b> in sources searched — that is not a guarantee.</p></div>
+</div>
+
+<section class="section" id="checker">
+<h2>Route checker — is this platform safe for what you're uploading?</h2>
+<p>Pick what you're uploading and whether it's AI-made. Earnup checks every open platform against the report's AI rules and flags anything closed, gated, or human-step-required before you route a single file.</p>
+<div class="calc">
+<label for="ch-type">What are you uploading?</label>
+<select id="ch-type"><option value="">— choose —</option></select>
+<label for="ch-ai">Is your content AI-made?</label>
+<select id="ch-ai"><option value="">— choose —</option><option value="yes">Yes — AI-generated / AI-assisted</option><option value="no">No — human-made only</option><option value="unsure">Mixed / not sure</option></select>
+<div class="result" id="ch-result">Pick a content type and AI status to see the verdict.</div>
+</div>
+<div id="ch-list"></div>
+</section>
+
+<section class="section" id="top10-section">
+<h2>Top 10 — most hands-off after setup</h2>
+<p>Ordered by completeness of browser/API automation × real payout × open entry, from the report's ranked shortlist.</p>
+<div class="top10" id="top10"></div>
+</section>
+
+<section class="section" id="pathways">
+<h2>Pathways — one piece of work, many payouts</h2>
+<p>This is the upgrade that matters most. Don't pick a single app. Pick a pathway: create once, let Muse reformat, retitle and syndicate it everywhere the rules allow. Each pathway lists the exact order to run it in.</p>
+<div class="pathways" id="pathways-list"></div>
+</section>
+
+<section class="section" id="planner">
+<h2>Plan a pathway — checklist</h2>
+<p>Pick one of the ten pathways, tick steps as Muse runs them, and export the plan when the batch is done.</p>
+<div class="calc">
+<label for="plan-path">Pathway</label>
+<select id="plan-path"></select>
+</div>
+<div class="progress-wrap"><div class="progress-bar" id="plan-progress"></div></div>
+<p class="count" id="plan-count"></p>
+<div id="plan-steps"></div>
+<div class="plan-actions"><button id="plan-reset" type="button">Reset ticks</button><button id="plan-export" type="button">Export plan (copy)</button></div>
+</section>
+
+<section class="section" id="stacks">
+<h2>Starter stacks — pick by your goal</h2>
+<div class="stacks" id="stacks-list"></div>
+</section>
+
+<section class="section" id="compare">
+<h2>Head-to-head — aggregators &amp; distributors</h2>
+<p>Aggregators are force-multipliers: one upload, many storefronts. Pick one per lane to avoid duplicate / conflicting listings.</p>
+<div class="tablewrap"><table><thead><tr><th>Lane</th><th>Option</th><th>You keep</th><th>Best for</th><th>Watch out</th></tr></thead><tbody id="compare-table"></tbody></table></div>
+<div class="notebox" style="margin-top:14px">
+<p style="margin:0;color:var(--muted)"><b>Compare side by side</b> — tick the options you're choosing between:</p>
+<div id="compare-pick" class="chips" style="justify-content:flex-start"></div>
+<div id="compare-out"></div>
+</div>
+</section>
+
+<section class="section" id="builder">
+<h2>Income builder — what a stack could look like</h2>
+<p>Not a promise — a planning tool. Drag to your real upload pace, pick a pathway, and see the maths you should test with a small batch first.</p>
+<div class="calc">
+<label for="calc-items">Items uploaded per month: <span id="calc-items-v">20</span></label>
+<input type="range" id="calc-items" min="1" max="200" value="20">
+<label for="calc-platforms">Platforms each item is syndicated to: <span id="calc-platforms-v">4</span></label>
+<input type="range" id="calc-platforms" min="1" max="8" value="4">
+<label for="calc-price">Average earnings per sale / download ($): <span id="calc-price-v">3</span></label>
+<input type="range" id="calc-price" min="1" max="50" value="3">
+<label for="calc-path">Pathway focus</label>
+<select id="calc-path"><option value="stock">Stock photos / video</option><option value="books">Books</option><option value="music">Music / beats</option><option value="design">Designs / POD</option><option value="courses">Courses / digital products</option></select>
+<label for="calc-rate">Your assumed sell-through rate (% of listings selling/downloading per month) <span id="calc-rate-v">use pathway default</span></label>
+<input type="range" id="calc-rate" min="0" max="100" value="0">
+<div class="result" id="calc-result"></div>
+<p id="calc-note"></p>
+<p>Rule of thumb from the research: syndication multiplies listings, not guaranteed sales. Test 20–50 items on one pathway, keep what sells, then scale that pathway — don't launch all 120 at once.</p>
+</div>
+</section>
+
+<section class="section" id="directory" style="margin-top:28px"><h2>Full directory — now 120 routes</h2><p>Use search + lane filters. New lanes added in this expansion: Music distribution, Video &amp; creator, Courses &amp; communities, Templates &amp; themes, Beats &amp; sync, Data &amp; datasets.</p></section>
+<div class="controls">
+<div class="grid-controls">
+<input id="q" type="search" placeholder="Search a platform, e.g. Adobe, KDP, fonts…" aria-label="Search platforms"/>
+<select id="lane" aria-label="Filter by lane"><option value="">All lanes</option></select>
+<select id="ai" aria-label="Filter by AI policy"><option value="">AI policy: any</option><option value="yes">AI allowed (labelled)</option><option value="no">AI banned</option><option value="mixed">Mixed / limited</option></select>
+<select id="status" aria-label="Filter by status"><option value="">Status: any</option><option value="open">Open</option><option value="gate">Application / curated / invite</option><option value="closed">Closed / paused</option></select>
+<select id="sort" aria-label="Sort by"><option value="name-asc">Sort: name A–Z</option><option value="name-desc">Sort: name Z–A</option><option value="lane">Sort: lane</option><option value="status">Sort: status</option></select>
+</div>
+<div class="chips"><button class="chip active" data-quick="">All</button><button class="chip" data-quick="api">Has API / FTP / SFTP</button><button class="chip" data-quick="open-ai">Open + AI allowed</button><button class="chip" data-quick="fav">Favourites ★</button><button type="button" id="export-csv" class="btn-export">Export CSV</button></div>
+<p class="count" id="count"></p>
+</div>
+
+<section class="section" style="margin-top:10px">
+<h2>The long list</h2>
+<p>Every card carries the report's payout, route, and caveats. "No explicit ban found" means none was found in sources searched — not permission. ★ saves a platform to your favourites (stored in your browser).</p>
+<div class="cards" id="cards"></div>
+<p id="empty" class="hidden" style="color:var(--muted)">No platforms match those filters. Clear the search or pick "All lanes."</p>
+</section>
+
+<section class="section">
+<h2>Could not verify</h2>
+<div class="notebox"><p style="margin:0;color:var(--muted)">The report leaves these open — treat them as unconfirmed, not as facts:</p>
+<ul>
+<li>Design By Humans and Cotton Bureau current royalty/payout rates — no usable Dec 2026 source found.</li>
+<li>Printful's official API scope/rates for product creation (Printify's API was verified via its developer docs; Printful's was only described second-hand).</li>
+<li>500px licensing rate conflict: ~30% (2026 guides) vs 30–60% (older guides).</li>
+<li>ACX 2026 royalty model conflict: legacy 40%/25% vs reported new 50%/30% — check ACX dashboard.</li>
+<li>NewsBreak per-view rates (unpublished; reports vary $1–$12 / 1,000 views).</li>
+<li>Design Bundles exact rate within 50–75% and payout minimum (terms behind login).</li>
+<li>Fontspring rate conflict: 50% (2026 guides) vs legacy 70% claims.</li>
+<li>Snapwire operating status post-StudioNow acquisition.</li>
+<li>For most platforms, whether terms expressly forbid a user-authorised agent operating the user's own account — only Redbubble and Etsy had explicit automation language in sources found.</li>
+<li>No platform was tested with a live upload; all figures are index-sourced, several from secondary guides quoting official pages in Dec 2026.</li>
+</ul></div>
+</section>
+
+<section class="section">
+<h2>How to read the human steps</h2>
+<div class="notebox"><p style="margin:0;color:var(--muted)">On almost every open platform the pattern is the same as Dreamstime: <b style="color:var(--text)">you</b> create the account and do ID / tax / payout setup once; after that the agent can upload, write metadata, price, and submit. The exceptions are flagged on their cards — ACX needs a human voice, Voices.com / Voice123 need your own voice and auditions, Foap missions / GigWalk / Field Agent need in-person capture, and OpenSea needs you to hold and sign with your own crypto wallet (never delegate seed phrases).</p></div>
+</section>
+
+<footer>Expanded edition: Dec 31, 2026 — 48 new routes (73–120) added from official platform pages listed on each card; rates for new entries are as marketed on those pages at expansion time and should be re-checked in the live dashboard before a large batch, as plans change often. Original research date: Dec 31, 2026. Primary/official pages among the sources: Adobe Stock Help (helpx.adobe.com), Alamy contributor page (alamy.com), Etsy Terms (etsy.com/legal/terms), Printify developer docs (developers.printify.com), Creative Fabrica Help (help.creativefabrica.com), Vocal resources (vocal.media). Secondary Dec 2026 guides quoting official pages were used for payout tables for Shutterstock, Pond5, Envato, KDP, Gumroad, POD and 3D lanes, as cited on each card.</footer>
+</div>
+
+<div id="modal" class="modal hidden"><div class="modal-backdrop"></div><div class="modal-card"><button type="button" class="modal-close" id="modal-close">✕</button><div id="modal-body"></div></div></div>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.register('./service-worker.js').catch(function () {});
+}
+</script>
+</body>
+</html>

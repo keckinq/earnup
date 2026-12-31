@@ -1,0 +1,1796 @@
+{
+ "top": [
+  {
+   "n": "Adobe Stock",
+   "w": "SFTP + CSV (5,000 rows) does upload + metadata + submit; AI allowed labelled; large buyer base",
+   "r": "SFTP + CSV + browser",
+   "p": "33% / 35%, min $25"
+  },
+  {
+   "n": "Amazon KDP",
+   "w": "One browser flow per book, ebook + print, Amazon traffic included, $0 direct-deposit threshold",
+   "r": "Browser",
+   "p": "70% ebook in band / 60% print"
+  },
+  {
+   "n": "Printify (+ storefront)",
+   "w": "Only true official API for POD product creation / publishing found",
+   "r": "REST API",
+   "p": "Keep price − cost (via storefront)"
+  },
+  {
+   "n": "BlackBox (video)",
+   "w": "One upload syndicates to 8 agencies — the Wirestock model, still operating, for video",
+   "r": "Browser",
+   "p": "85% of net royalties, min $10"
+  },
+  {
+   "n": "Pond5",
+   "w": "FTP upload, agent sets prices (non-video), all media in one account",
+   "r": "FTP + browser",
+   "p": "30% / 40% excl. video, min $25"
+  },
+  {
+   "n": "Shutterstock",
+   "w": "FTPS bulk upload, huge buyer base — human (non-AI) content only",
+   "r": "FTPS + browser",
+   "p": "15% Standard from 2027, min $25"
+  },
+  {
+   "n": "Draft2Digital",
+   "w": "One upload → many bookstores + libraries; near-KDP economics without per-store work",
+   "r": "Browser",
+   "p": "~60% of list, $20 activation"
+  },
+  {
+   "n": "Gumroad",
+   "w": "Create / upload / price / publish end-to-end; MoR handles tax; Discover is the only traffic caveat",
+   "r": "Browser",
+   "p": "10% + $0.50 direct, min $100"
+  },
+  {
+   "n": "TeePublic",
+   "w": "Simplest POD: upload once, fixed per-item pay, no pricing work",
+   "r": "Browser",
+   "p": "~$4 / tee, monthly PayPal / Payoneer"
+  },
+  {
+   "n": "CGTrader",
+   "w": "No gate, upload + price + publish 3D, weekly payouts",
+   "r": "Browser",
+   "p": "55–80%, 20-day hold"
+  }
+ ],
+ "directory": [
+  {
+   "n": "Dreamstime — baseline",
+   "lane": "Stock",
+   "ai": "yes",
+   "st": "open",
+   "route": "Browser / FTP",
+   "auto": "Upload, title/description/keywords, category, submit — your existing pipeline",
+   "acct": "Open; human creates account",
+   "pay": "25–50% non-exclusive, 60% exclusive + $0.20/upload · Min $100 · PayPal/Payoneer/Skrill",
+   "rules": "AI allowed in Generative AI category with disclosure in title/description; no generated faces; no AI editorial. Bot: no explicit ban found.",
+   "src": "https://www.blogformula.net/en/11420"
+  },
+  {
+   "n": "1 · Adobe Stock",
+   "lane": "Stock",
+   "ai": "yes",
+   "st": "open",
+   "route": "SFTP + CSV + browser",
+   "auto": "Everything — upload, title, up to 49 keywords, category, AI flag, releases, submit; CSV metadata up to 5,000 rows",
+   "acct": "Open; Adobe ID, 18+; human does ID/tax/payment",
+   "pay": "33% photos/vectors/illustrations, 35% video · Min $25 · First payout ≥45 days after first sale · PayPal/Payoneer/Skrill",
+   "rules": "AI allowed if labelled “Created using generative AI tools”; tool must grant commercial rights; no artist/celebrity/brand names in prompt/title/keywords; max ~3 similar variants (spam = closure). No public contributor upload API found. Bot: no explicit ban found; use only Adobe-provided interfaces.",
+   "src": "https://helpx.adobe.com/stock/contributor/submit-your-content/submit-generative-ai-content/submit-generative-ai-content.html"
+  },
+  {
+   "n": "2 · Shutterstock",
+   "lane": "Stock",
+   "ai": "no",
+   "st": "open",
+   "route": "FTPS + browser",
+   "auto": "Upload, metadata, keywording, submit (pricing is platform-set); 100 files/batch reported",
+   "acct": "Open",
+   "pay": "Through Dec 31, 2026: 15–40% tiered, resets Jan 1 · From Jan 1, 2027: Standard 15% images/video, Signature 25% images / 30% video (annual review); floor $0.10/download · Min $25 (contributor-set $25–$2,000) · PayPal/Payoneer/Skrill, paid 7th–15th",
+   "rules": "AI-generated contributor content NOT accepted. Non-exclusive. Bot: no explicit ban found.",
+   "src": "https://bizolaunch.com/sell-images-shutterstock/"
+  },
+  {
+   "n": "3 · Alamy",
+   "lane": "Stock",
+   "ai": "no",
+   "st": "open",
+   "route": "Browser only",
+   "auto": "Upload, caption + ≥5 tags in Alamy Image Manager, submit for QC. No FTP/API found",
+   "acct": "Open; new contributors start Silver",
+   "pay": "Bronze 15% (<$250/yr), Silver 20% ($250–$3,000), Gold 40% ($3,000–$25,000), Platinum 50% exclusive (>$25,000) — new tiers eff. Sep 1, 2026 · Min >$75 cleared funds · Monthly · PayPal/bank",
+   "rules": "AI banned outright — breach of Contributor Agreement, account termination. Bot: no explicit ban found.",
+   "src": "https://www.alamy.com/contributor/sell-stock-images/"
+  },
+  {
+   "n": "4 · iStock / Getty Images",
+   "lane": "Stock",
+   "ai": "no",
+   "st": "gate",
+   "route": "Browser only (ESP)",
+   "auto": "Upload via Getty ESP web, metadata, submit — after approval",
+   "acct": "Application with ~6 sample files, human; start non-exclusive",
+   "pay": "15% photos non-exclusive, 20% illustrations/video; exclusive 25–45% (rate card eff. Jul 1, 2026) · Min $100 · Paid 25th · PayPal/Payoneer",
+   "rules": "Generative AI not accepted (limited AI retouch allowed); exclusivity per content type. ⚠️ Getty filed prepackaged Chapter 11 in 2026; it says royalties paid as normal — monitor. Bot: no explicit ban found.",
+   "src": "https://www.photoworkout.com/sell-stock-photos-make-money/"
+  },
+  {
+   "n": "5 · Pond5",
+   "lane": "Stock",
+   "ai": "no",
+   "st": "open",
+   "route": "FTP + browser",
+   "auto": "Upload, title/keywords, set own price (except video — tiered by Pond5), submit for curation; CSV metadata support reported",
+   "acct": "Open; ID verification",
+   "pay": "30% all media, 40% exclusive video · Min $25 · Paid 15th · PayPal/Skrill (4% fee)/Payoneer",
+   "rules": "AI-generated content not accepted; repeated submissions can lead to suspension. Bot: no explicit ban found.",
+   "src": "https://aistackguides.com/blog/pond5-contributor-fees-2026"
+  },
+  {
+   "n": "6 · Depositphotos",
+   "lane": "Stock",
+   "ai": "no",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload, metadata, submit",
+   "acct": "Open + exam: 5 best works",
+   "pay": "30–38% pack sales by level (Green→Platinum), $0.25–$0.33 subscription/download · Min $25 · PayPal/Payoneer/Skrill, manual request",
+   "rules": "AI-generated files not accepted. Note: reported commission cut from Jan 1, 2027 — verify. Bot: no explicit ban found.",
+   "src": "https://stocksells.com/en/blog/best-microstock-sites"
+  },
+  {
+   "n": "7 · 123RF",
+   "lane": "Stock",
+   "ai": "yes",
+   "st": "closed",
+   "route": "Browser",
+   "auto": "Upload, metadata, AI category tagging, submit",
+   "acct": "⚠️ New contributor sign-ups reported paused (Nov 2026); ID verification + 10-image review when open",
+   "pay": "30–60% credit sales by 8 levels, $0.216–$0.432 subscription · Min ~$50 PayPal · Auto monthly",
+   "rules": "AI allowed in dedicated “Ai Generated Images” category, ≥6 MP. Bot: no explicit ban found.",
+   "src": "https://stocksells.com/en/blog/best-microstock-sites"
+  },
+  {
+   "n": "8 · Freepik Contributor / Magnific",
+   "lane": "Stock",
+   "ai": "yes",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, tags, AI label, submit",
+   "acct": "Open, but first review requires 150–200 assets on dashboard — high front-load",
+   "pay": "50% of subscriber net revenue, weighted downloads (photo/vector/PSD=3, icon=1, video=12) · Min $25 or €50 · PayPal/Payoneer/SEPA, paid ~2 months after download month",
+   "rules": "AI allowed with AI tag; editable vectors/PSD quality checked. Bot: no explicit ban found.",
+   "src": "https://www.blogformula.net/en/11420"
+  },
+  {
+   "n": "9 · Vecteezy Contributor",
+   "lane": "Stock",
+   "ai": "yes",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload, metadata, AI label + tool selection, Pro/Free choice, submit",
+   "acct": "Application with 10 best assets",
+   "pay": "Pro: 50% subscription revenue share; Free: $5/1,000 downloads photos/vectors, $10/1,000 video · Min $25 after tax form · PayPal/Payoneer",
+   "rules": "AI allowed, labelled; AI photos must be photorealistic. Non-exclusive. Bot: no explicit ban found.",
+   "src": "https://www.blogformula.net/en/11420"
+  },
+  {
+   "n": "10 · Envato Market",
+   "lane": "Stock",
+   "ai": "mixed",
+   "st": "closed",
+   "route": "Browser (+ FTP historically, not verified for 2026)",
+   "auto": "Existing authors only: upload item, description/tags, set item price, submit for review. Covers PhotoDune / GraphicRiver / VideoHive / AudioJungle / ThemeForest / CodeCanyon / 3DOcean",
+   "acct": "⚠️ NEW AUTHORS PAUSED / invitation-only in 2026, no reopening date; AudioJungle has not taken new audio authors since 2021",
+   "pay": "Flat 50% of item price from Jul 1, 2026 (exclusivity abolished), buyer fee added by Envato · Min $50 · Paid 15th · Bank/PayPal",
+   "rules": "AI not accepted as an item's main component (per font/market guides). Bot: no explicit ban found.",
+   "src": "https://aistackguides.com/blog/envato-fees-2026"
+  },
+  {
+   "n": "11 · Envato Elements Author",
+   "lane": "Stock",
+   "ai": "mixed",
+   "st": "closed",
+   "route": "Browser",
+   "auto": "Upload assets for subscription pool",
+   "acct": "Via Envato author route — subject to same new-author pause; verify",
+   "pay": "Share of 50% of net subscription revenue reported for Elements",
+   "rules": "See Envato Market above. Bot: no explicit ban found.",
+   "src": "https://tracklog.studio/platforms/audiojungle/"
+  },
+  {
+   "n": "12 · Motion Array",
+   "lane": "Stock",
+   "ai": "mixed",
+   "st": "closed",
+   "route": "Browser",
+   "auto": "Upload, metadata, submit (5 best works for evaluation). Artlist-owned",
+   "acct": "⚠️ Applications closed when checked Oct 2026",
+   "pay": "Existing contributors: category revenue pool, 10–50% by category/level (photos 10–30%, templates 20–50%) · Min $50 · 15th of following month · PayPal/Payoneer",
+   "rules": "Non-exclusive; AI music rule not stated. Bot: no explicit ban found.",
+   "src": "https://rastock.ai/blog/motion-array-contributor-payouts"
+  },
+  {
+   "n": "13 · Storyblocks Contributor",
+   "lane": "Stock",
+   "ai": "no",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload, metadata, submit after application",
+   "acct": "Application, portfolio review",
+   "pay": "Share of subscription revenue by relative downloads — no fixed % published; music is exclusive, 1-year auto-renewing term",
+   "rules": "AI-generated uploads explicitly banned (video/music). Bot: no explicit ban found.",
+   "src": "https://www.deadworkstudio.com/guides/best-sites-to-sell-stock-footage/"
+  },
+  {
+   "n": "14 · Artgrid / Artlist",
+   "lane": "Stock",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload/metadata after acceptance only. Curated stock footage",
+   "acct": "Curated application with portfolio, review up to ~3 months; Artlist/Motion Array/Epidemic reported closed to new artists Oct 2026",
+   "pay": "Share of 30% subscription pool by downloads, paid once a year. Non-exclusive",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.deadworkstudio.com/guides/best-sites-to-sell-stock-footage/"
+  },
+  {
+   "n": "15 · Wirestock — changed model",
+   "lane": "Stock",
+   "ai": "yes",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Now: upload once + metadata — content enters Dataset Deals (no opt-out). ⚠️ From Jan 20, 2026 Wirestock stopped sending new uploads to stock marketplaces; portfolio/marketplace retired Apr 2026. Do not treat as stock syndication",
+   "acct": "Open",
+   "pay": "50% pro-rata share of dataset deals + per-sale project payments (rate unpublished) + freelance projects · Min $30 PayPal / $50 Payoneer · Monthly",
+   "rules": "AI work accepted with model declared/tagged, no near-duplicate dumps; licence is broad/sublicensable and survives account closure — read terms. Bot: no explicit ban found.",
+   "src": "https://origindatapartners.com/guides/wirestock-review"
+  },
+  {
+   "n": "16 · BlackBox (BlackBox Global)",
+   "lane": "Stock",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload once + title/keywords (8 min, up to 49) + submit; BlackBox QC then forwards to 8 agencies (Shutterstock, Pond5, Adobe, Depositphotos, iStock, Freepik, Envato Elements, Canva) as “BlackBoxGuild”. Weekly cap 50 clips (new) / 70 (pre-Apr 15, 2025)",
+   "acct": "Free sign-up + approval/curation, human",
+   "pay": "You keep 85% of net royalties (BlackBox keeps 15% of what agencies pay, not of gross price) · Min $10 · PayPal · 20th monthly",
+   "rules": "Video only; dataset licensing cannot be opted out (post-2022 accounts auto-enrolled in subscription). Bot: no explicit ban found.",
+   "src": "https://clipengineai.positivafilms.com/blog/blackbox-five-earnings-categories-explained"
+  },
+  {
+   "n": "17 · 500px Licensing",
+   "lane": "Stock",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser + app",
+   "auto": "Upload portfolio, metadata, opt into licensing (distributed via Getty / Visual China)",
+   "acct": "Open (free/paid membership tiers)",
+   "pay": "~30% royalty on licence sales reported (30–60% in older guides — conflicting, see Could not verify) · Min reported $50",
+   "rules": "Human-capture photography focus. Bot: no explicit ban found.",
+   "src": "https://rawly.app/blog/apps-that-pay-you-to-take-photos"
+  },
+  {
+   "n": "18 · Redbubble",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser only",
+   "auto": "Upload design, title, ≤15 tags, description, enable/disable products, placement, set markup — but see bot rule. 30 works/day limit",
+   "acct": "Open; shop classified Standard/Premium after ~5 designs + phone verification",
+   "pay": "Markup you set (default 10% of base) minus tier fee: Standard 50%, Premium 20%, Pro 0% of monthly earnings, capped $150/period, +50% fee on markup >20% · Min $10 (from Jul 1, 2026) · Monthly by 15th · PayPal / US-UK-AU bank",
+   "rules": "Original work only; tag-spam/low-effort volume → Standard tier. 🚨 Bot: automated uploading with bots/scrapers is NOT allowed without written permission (Community Guidelines, as reported). Agent must operate at human pace / seek permission — highest enforcement risk in POD lane.",
+   "src": "https://freelancesites.net/guide/how-to-sell-your-first-design-on-redbubble"
+  },
+  {
+   "n": "19 · TeePublic",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, title/tags, product selection, publish",
+   "acct": "Open; Artisan vs Apprentice tier (Apprentice earns less, excluded from search)",
+   "pay": "Fixed per item — e.g. Artisan tee $4 full price / $2 on sale, hoodie $4–$8 · Monthly · PayPal/Payoneer. Platform sets prices/sales, no opt-out",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://wealthraxy.com/best-sites-like-redbubble/"
+  },
+  {
+   "n": "20 · Zazzle",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, create products, set royalty, metadata, publish; bulk product creation tools in browser. POD + digital downloads",
+   "acct": "Open; human tax (SSN/EIN)",
+   "pay": "Royalty you set: 5% standard, up to 50% physical, up to 99% digital downloads; excess fee 5% of royalty if >10%, marketing fee 35–50% of royalties on Zazzle-driven sales · Min $50 PayPal / $100 check · Within 45 days of month-end",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://digitaldrops.fyi/sites-similar-to-redbubble/"
+  },
+  {
+   "n": "21 · Displate",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, title/tags, publish. Metal posters only",
+   "acct": "Open",
+   "pay": "Fixed $4.50 (M) / $9 (L) / $14.50 (XL) per sale (terms eff. Oct 5, 2026); 41% via own Share & Earn link · Min $50 · PayPal only · Request, within 45 days. Platform sets price",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://digitaldrops.fyi/sites-similar-to-redbubble/"
+  },
+  {
+   "n": "22 · Society6",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload, metadata, publish — for approved artists only. New Artist Studio Aug 2026: one upload for all products",
+   "acct": "⚠️ Curated/invite-only since Mar 2025; many shops deactivated; apparel removed Oct 2025; US shipping only currently",
+   "pay": "Fixed 10% on prints/posters/framed/pillows/tapestries, 5% everything else; artist no longer sets price/markup",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.printkk.com/blog/articles/society6-alternatives"
+  },
+  {
+   "n": "23 · Threadless Artist Shops",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, set retail price, product selection, publish. Own storefront + marketplace",
+   "acct": "Open; free shop",
+   "pay": "Own shop: net retail − base fee (product cost + 5% processing); Marketplace sales: flat 10% of net retail · PayPal only · 15th–20th monthly, after 15-day pending",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://digitaldrops.fyi/sites-similar-to-redbubble/"
+  },
+  {
+   "n": "24 · Spreadshirt / Spreadshop",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, metadata, publish; Spreadshop: set own margin",
+   "acct": "Open; start limit 10 designs, reviewed before limit rises to 50",
+   "pay": "Marketplace fixed design price (~$3.25 US tee reported); Spreadshop markup model · Min ~$10 US / $25 other regions reported · PayPal/US bank, by 15th working day of following month",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://printcube.io/blog/sites-like-redbubble"
+  },
+  {
+   "n": "25 · Merch by Amazon",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload 4500×5400 PNG, title/brand/bullets, suggest price, product/colour selection, submit for Amazon review",
+   "acct": "Invite/application-only, manual review 2–8 weeks, ~30–40% approval reported, 60-day reapply wait; upload tiers gate volume by sales",
+   "pay": "Royalty = price − production cost, tiered since Jun 1, 2026: $19.99 tee pays $2.44 Creator (<15% external traffic) / $4.88 Plus (≥15%) / $5.27 Premium (≥35%) · Monthly, ~30–60 days lag · Direct deposit",
+   "rules": "Bot: no explicit ban found; Amazon polices duplicate/AI-spam accounts aggressively per guides.",
+   "src": "https://wrenchandwallet.com/how-to-make-money-amazon-merch/"
+  },
+  {
+   "n": "26 · Printify",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Official REST API + browser",
+   "auto": "Best API in POD lane — create products, upload artwork, generate mockups, publish to connected store, submit orders (600 req/min global; publishing 200/30 min). NOT a marketplace — needs a storefront (Etsy/Shopify/WooCommerce/etc., or Printify Pop-Up Store)",
+   "acct": "Open",
+   "pay": "No royalty — you keep store sale price − product/shipping cost; money is paid by the storefront, not Printify. Free plan (5 stores) / Premium discount plan",
+   "rules": "Bot: API use is expressly supported (API Terms apply).",
+   "src": "https://developers.printify.com/robots.txt"
+  },
+  {
+   "n": "27 · Printful",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "API + browser",
+   "auto": "Create products, mockups, pricing, publish to Etsy/Shopify/etc.; official API also exists (not separately verified in this run — see Could not verify). NOT a marketplace — needs a storefront (own Quick Stores option exists)",
+   "acct": "Open",
+   "pay": "Keep store price − fulfilment cost; Printful charges only on orders; Free plan, Growth $24.99/mo (free after $12k/yr sales reported)",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://podvector.ai/articles/suppliers-and-fulfillment/connecting-suppliers-to-stores/etsy-integration-with-printful-printify"
+  },
+  {
+   "n": "28 · Spring (Teespring) — CLOSED",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "closed",
+   "route": "—",
+   "auto": "Stores/selling tools turned off Oct 28, 2026. Do not start",
+   "acct": "Closed",
+   "pay": "Remaining balances via Spring Account Center, min $25, PayPal only",
+   "rules": "Closed.",
+   "src": "https://bootstrappingecommerce.com/best-teespring-alternatives/"
+  },
+  {
+   "n": "29 · Bonfire",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Create campaign, upload design, set price above base, launch. Campaign model — designs sell in windows, not evergreen marketplace search",
+   "acct": "Open",
+   "pay": "Keep price − base cost (8% campaign processing in one comparator) · Min $5 PayPal reported · 1–3 days after printing starts",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://freelancesites.net/section/creator-merch-like-fourthwall"
+  },
+  {
+   "n": "30 · Design By Humans / Cotton Bureau",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload/submit designs for store/campaigns. DBH open store; Cotton Bureau is submission/curated (designs run if selected/pre-order threshold met)",
+   "acct": "DBH open; Cotton Bureau curated",
+   "pay": "Could not verify current rates from sources in this run — see Could not verify",
+   "rules": "Bot: no explicit ban found.",
+   "src": ""
+  },
+  {
+   "n": "31 · INPRNT",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload, pricing from defaults, publish. Fine-art prints (curated)",
+   "acct": "Application / community vote",
+   "pay": "Gallery: 50% fine-art prints, 30% other products; Studio: 25% / 15%; no floor stated in sources",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://digitaloriginal.app/article-top-7-platforms-where-digital-artists-can-sell/"
+  },
+  {
+   "n": "32 · Fine Art America / Pixels",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, set own markup per product, publish; bulk tools in browser. Prints + POD",
+   "acct": "Open; free (25 images) / Premium $30/yr",
+   "pay": "You keep 100% of the markup you set above base price; 0% commission on originals (self-fulfilled); no minimum published",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://digitaloriginal.app/article-top-7-platforms-where-digital-artists-can-sell/"
+  },
+  {
+   "n": "33 · ArtPal",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "List originals / POD, set markup. Art + POD",
+   "acct": "Open; free",
+   "pay": "0% commission on self-fulfilled originals; POD profit = markup over base. Smaller traffic",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://vograce.com/blogs/news/best-platforms-sell-art-online"
+  },
+  {
+   "n": "34 · Saatchi Art",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Prints only: upload, metadata, publish. Originals + open-edition prints",
+   "acct": "Open",
+   "pay": "40% commission on originals (you keep 60%); prints 60% of profit reported; paid 14–19 days after delivery",
+   "rules": "⚠️ Originals require human packing/shipping — only the prints lane is hands-off. Bot: no explicit ban found.",
+   "src": "https://digitaloriginal.app/article-top-7-platforms-where-digital-artists-can-sell/"
+  },
+  {
+   "n": "35 · Etsy (digital)",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser + official Etsy API for authorised apps",
+   "auto": "Create listing, upload files, title/tags/description, pricing, publish — with human involvement required (see bot rule). Marketplace for printables/templates/SVG/AI art",
+   "acct": "Open; human ID/tax/bank verification",
+   "pay": "$0.20 listing fee (4 months, re-charged per sale), 6.5% transaction, 3% + $0.25 US processing, Offsite Ads 12–15% if attributed (cap $100); Etsy Payments to bank, no platform minimum beyond fee balance",
+   "rules": "AI art allowed with disclosure in description; AI patterns/recipes/functional instructions banned; prompt bundles banned. 🚨 Bot: Oct 2026 — bot-generated listings with no individual human involvement are banned (removal, repeat = shop removal); Dec 16, 2026 Terms: Etsy may block Automated Agents, sellers are liable for tools they authorise.",
+   "src": "https://www.etsy.com/legal/terms/"
+  },
+  {
+   "n": "36 · Gumroad",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Create product, upload files (≤20 GB paid), description, price, publish; workflows/licence keys. Own-store checkout + Discover marketplace. No official seller upload API verified",
+   "acct": "Open; human Stripe/bank + risk review after ~$100",
+   "pay": "Direct sales 10% + $0.50 + 2.9% + $0.30 processing (5% + $0.50 after $20k/month); Discover flat 30% · Min $100 for scheduled payouts (raised Mar 2026) · Bank free / PayPal 2%. Gumroad is merchant of record (handles tax)",
+   "rules": "PLR/MRR resale banned. Bot: no explicit ban found. Caveat: no built-in traffic except Discover (gated at $100 + review).",
+   "src": "https://dodopayments.com/blogs/gumroad-fees-explained"
+  },
+  {
+   "n": "37 · Ko-fi",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Create shop item, upload, price, publish. Own-store shop/memberships/commissions",
+   "acct": "Open; connect own Stripe/PayPal",
+   "pay": "5% shop fee on free plan, 0% on Gold ($12/mo), + processor fees; paid instantly to your Stripe/PayPal, no minimum. Tax is seller's own",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://goodpay.dev/articles/gumroad-alternatives/"
+  },
+  {
+   "n": "38 · Payhip",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload product, description, price, publish; VAT handling built in. Own-store digital products",
+   "acct": "Open; connect Stripe/PayPal",
+   "pay": "Free 5% / Plus $29/mo 2% / Pro $99/mo 0%, + processor fees; instant to Stripe/PayPal, no minimum. Handles EU/UK/US/CA tax on digital",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://goodpay.dev/articles/gumroad-alternatives/"
+  },
+  {
+   "n": "39 · Sellfy",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, listing, price, publish. Own-store digital + merch",
+   "acct": "Paid plans Starter $22–29/mo (sales cap $10k/yr), Business $59–79, Premium $119–159; 0% transaction fee within cap",
+   "pay": "Instant to own Stripe/PayPal; seller remits tax",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://sellwares.com/payhip-alternatives"
+  },
+  {
+   "n": "40 · Stan Store",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Create digital product, upload, price, publish from browser/mobile web. Own-store creator storefront",
+   "acct": "Paid subscription (~$29/mo tier reported in comparators)",
+   "pay": "0% transaction fee model reported; payouts via Stripe. No marketplace traffic — seller brings audience",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://goodpay.dev/articles/gumroad-alternatives/"
+  },
+  {
+   "n": "41 · Lemon Squeezy — CLOSED to new sellers",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "closed",
+   "route": "—",
+   "auto": "No new sign-ups from Nov 16, 2026; payments stop Mar 31, 2027. Do not start",
+   "acct": "Closed to new sellers",
+   "pay": "Was 5% + $0.50, MoR, min $50",
+   "rules": "Closed.",
+   "src": "https://sellwares.com/payhip-alternatives"
+  },
+  {
+   "n": "42 · Creative Market",
+   "lane": "Digital products & books",
+   "ai": "yes",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "After shop approval — Product Editor: category, description, price, upload ≤4 GB, screenshots, tags, publish, no per-product review. Design assets (fonts/graphics/templates/3D)",
+   "acct": "Curated application with portfolio (10–20 pieces), human review/waitlist",
+   "pay": "50% of net/list on standard licences (varies per shop/product) · Min $20 request · Monthly via Tipalti (ACH free, PayPal/wire fees)",
+   "rules": "AI products allowed with disclosure → visible AI label; machine/randomly-generated content banned. Bot: no explicit ban found.",
+   "src": "https://digitaldropshippingmastery.com/how-to-sell-on-creative-market/"
+  },
+  {
+   "n": "43 · Creative Fabrica",
+   "lane": "Digital products & books",
+   "ai": "yes",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Open store, upload, metadata, publish; earnings mainly from All Access downloads. Fonts/crafts/SVG (subscription-first)",
+   "acct": "Open; free designer membership",
+   "pay": "Single sales historically 50% net (75% self-referred) — note: help centre now says it no longer sells single items; income is per subscriber download from pool (per-download amount very small, ~cents); request anytime: PayPal within 7 days ($0.50 fee <$10), Payoneer min $100, bank min $100 + $20 fee",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://help.creativefabrica.com/hc/en-us/articles/4401898664722-Why-open-a-store-on-Creative-Fabrica"
+  },
+  {
+   "n": "44 · Design Bundles / Font Bundles",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload, metadata, price (min prices apply), publish; Partner Fund for membership downloads. Craft/SVG/fonts",
+   "acct": "Seller registration/approval",
+   "pay": "50–75% commission reported (seller sign-up page) · $20 min, monthly reported — terms behind login, verify in account",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.honedassets.com/blog/where-to-sell-digital-assets-in-2026"
+  },
+  {
+   "n": "45 · The Hungry JPEG — likely defunct",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "closed",
+   "route": "—",
+   "auto": "Domain now lands on a stock-photo site with no designer programme published (Dec 2026 check reported in source). Do not plan on it",
+   "acct": "Likely defunct as designer marketplace",
+   "pay": "—",
+   "rules": "—",
+   "src": "https://holdto1.com/blog/best-platforms-for-selling-templates/"
+  },
+  {
+   "n": "46 · Amazon KDP",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser (no public upload API)",
+   "auto": "Everything after manuscript exists — create title, upload interior + cover, description/keywords (7 backend keywords)/categories, set price/royalty, publish; also paperback/hardcover. Ebooks + print books",
+   "acct": "Open; Amazon account; human tax interview + bank",
+   "pay": "Ebook 70% at $2.99–$12.99 (ceiling raised from $9.99 on Jul 7, 2026) minus $0.15/MB delivery, else 35%; print 60% ≥$9.99 / 50% below, minus printing; paid monthly ~60 days after sale month; $0 threshold direct deposit, $100 cheque/wire",
+   "rules": "KDP Select = 90-day digital exclusivity (optional); low-content / duplicate-title spam is policed; new title creation reportedly capped 2/format/week in one source — verify. Bot: no explicit ban found in sources searched.",
+   "src": "https://cartmango.com/kdp-royalties/"
+  },
+  {
+   "n": "47 · Barnes & Noble Press",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload manuscript/cover, metadata, price, publish. Ebooks + print",
+   "acct": "Open",
+   "pay": "70% ebook; print 55% of list minus printing (min print price $14.99 from Apr 2026); free to publish. Non-exclusive",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://spines.com/top-free-publishing-sites-for-independent-authors/"
+  },
+  {
+   "n": "48 · Draft2Digital (owns Smashwords)",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload once → distributes to Apple, B&N, Kobo, Smashwords Store, libraries (OverDrive/Hoopla etc.); Amazon by invitation; metadata/price set once. Ebook/print aggregator",
+   "acct": "Open; $20 one-time activation for new accounts (from Apr/May 2026) + $12/yr if earnings <$100",
+   "pay": "~60% of list at major stores (≈10% of retail taken by D2D); Smashwords Store 75% at ≥$2.99. Non-exclusive",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://spines.com/top-free-publishing-sites-for-independent-authors/"
+  },
+  {
+   "n": "49 · Lulu",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, metadata, price, publish to Lulu store / retail distribution. Print + ebooks",
+   "acct": "Open; $4.99 one-time per ebook for global distribution",
+   "pay": "90% of ebook profit, 80% of print profit (direct); retail channel much thinner after retailer 50% + print cost",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://spines.com/top-free-publishing-sites-for-independent-authors/"
+  },
+  {
+   "n": "50 · IngramSpark",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload files, metadata, wholesale discount, price, enable distribution (45,000+ retailers/libraries). Print/ebook wholesale distribution",
+   "acct": "Open; setup/revisions free from Feb 1, 2026; 1.875% distribution fee per sale",
+   "pay": "Print: list − wholesale discount (40–55%) − printing − fee; ebook 85% of net received; ~90-day payment lag reported",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://selfpubgo.com/blog/self-publishing-platforms"
+  },
+  {
+   "n": "51 · Pond5 Audio",
+   "lane": "Audio & voice",
+   "ai": "no",
+   "st": "open",
+   "route": "FTP + browser",
+   "auto": "See #5 Pond5 — open, agent-uploadable, set own price",
+   "acct": "Open (see Pond5)",
+   "pay": "30% (see Pond5)",
+   "rules": "AI music: Pond5 bans AI-generated content generally. This is the most accessible stock-audio lane found.",
+   "src": "https://aistackguides.com/blog/pond5-contributor-fees-2026"
+  },
+  {
+   "n": "52 · AudioJungle",
+   "lane": "Audio & voice",
+   "ai": "mixed",
+   "st": "closed",
+   "route": "Browser",
+   "auto": "See #10 Envato Market — existing authors only",
+   "acct": "Closed to new audio authors since 2021 / Envato pause",
+   "pay": "Existing authors: 50%, min $50",
+   "rules": "See Envato Market.",
+   "src": "https://tracklog.studio/platforms/audiojungle/"
+  },
+  {
+   "n": "53 · Artlist (music) / Epidemic Sound",
+   "lane": "Audio & voice",
+   "ai": "mixed",
+   "st": "closed",
+   "route": "—",
+   "auto": "Curated/closed — not open upload. Epidemic buys/owns financial rights; Artlist is curated commissioning",
+   "acct": "Both closed to new artists (Oct 2026). Not agent-startable",
+   "pay": "—",
+   "rules": "Not agent-startable.",
+   "src": "https://tracklog.studio/guides/upload-one-track-to-several-stock-sites/"
+  },
+  {
+   "n": "54 · Storyblocks Audio",
+   "lane": "Audio & voice",
+   "ai": "no",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "See #13 Storyblocks — application, exclusive music",
+   "acct": "Application",
+   "pay": "See Storyblocks",
+   "rules": "AI banned.",
+   "src": "https://tracklog.studio/guides/best-stock-music-sites-for-composers/"
+  },
+  {
+   "n": "55 · ACX / Audible",
+   "lane": "Audio & voice",
+   "ai": "no",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Only the back office — create title, upload finished audio chapters + cover, metadata, distribution choice, submit for QA. Audiobooks",
+   "acct": "Open (back office)",
+   "pay": "Exclusive 40% (legacy) / 50% reported under 2026 model, non-exclusive 25% / 30% — conflicting reports, verify in ACX; exclusive term 7 years; royalty-share splits half to narrator",
+   "rules": "🚨 Human step is real: narration must be human (or ACX's own Virtual Voice where offered); third-party AI narration rejected per sources. The agent cannot supply the voice; a human narrator (hired or you) must.",
+   "src": "https://www.texfaber.com/articles/audiobook-production-compared/"
+  },
+  {
+   "n": "56 · Voices.com / Voice123",
+   "lane": "Audio & voice",
+   "ai": "no",
+   "st": "open",
+   "route": "—",
+   "auto": "🚨 Not agent-automatable for earning: jobs require your own human voice, auditions, and live recording. Agent could at most manage profile/applications",
+   "acct": "Voices.com also charges talent membership (~$499/yr reported in comparator) + commission",
+   "pay": "Per job (talent marketplaces)",
+   "rules": "Flag as human-presence-required.",
+   "src": "https://www.texfaber.com/articles/audiobook-production-compared/"
+  },
+  {
+   "n": "57 · Medium Partner Program",
+   "lane": "Writing",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser (editor; no official publish API for partners verified)",
+   "auto": "Draft, format, publish, paywall, tags — fully browser-based. Articles",
+   "acct": "Open, but must buy Medium membership ($5/mo or $50/yr) to earn, 18+, ≥1 story, Stripe + tax in eligible country (US eligible)",
+   "pay": "Share of member revenue by member reading time (30-sec read) + engagement; no published per-read rate · Min $10 · Monthly via Stripe to bank",
+   "rules": "AI-written spam / undisclosed AI is a programme risk — Medium requires AI disclosure; verify current policy before scaling. Bot: no explicit ban found in sources searched.",
+   "src": "https://creatorcostguide.com/substack-vs-medium/"
+  },
+  {
+   "n": "58 · Vocal Media",
+   "lane": "Writing",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Write, publish, enter Challenges. Stories",
+   "acct": "Open free; Vocal+ $9.99/mo",
+   "pay": "$3.80/1,000 reads free, $6.00/1,000 Vocal+ · Min withdrawal $35 free / $20 Vocal+, via Stripe; tips/pledges extra; challenge prizes $50–$5,000 reported",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://vocal.media/resources/step-8-getting-paid"
+  },
+  {
+   "n": "59 · Substack",
+   "lane": "Writing",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Publish posts, set paid tiers — but revenue requires an audience the agent must build; no marketplace discovery comparable to Medium. Newsletter",
+   "acct": "Open; Stripe",
+   "pay": "You keep subscription revenue minus Substack 10% + Stripe 2.9% + $0.30 + ~0.5–0.7% billing; no minimum (Stripe payouts)",
+   "rules": "Bulk/AI-generated newsletters risk spam/deliverability and Substack terms — human editorial involvement advisable. Bot: no explicit ban found.",
+   "src": "https://creatorcostguide.com/substack-vs-medium/"
+  },
+  {
+   "n": "60 · NewsBreak Contributor",
+   "lane": "Writing",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser / app",
+   "auto": "Publish articles via contributor portal. Local news/lifestyle",
+   "acct": "Application/eligibility, US-focused local content",
+   "pay": "Per-1,000-views model, rate not published (reports $1–$12/1,000 vary widely — unverified)",
+   "rules": "⚠️ Content must be genuine local/news reporting — agent-fabricated local news is a factuality/policy risk; treat as human-supervised only. Bot: no explicit ban found.",
+   "src": "https://www.aeolists.com/blog/best-blogging-platforms-that-pay-writers/"
+  },
+  {
+   "n": "61 · HubPages (Arena Group)",
+   "lane": "Writing",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Write/publish articles, ad layout is platform-run. Evergreen articles",
+   "acct": "Open free",
+   "pay": "60% of ad impressions · Min $50 via PayPal. Slow, search-dependent income",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.aeolists.com/blog/best-blogging-platforms-that-pay-writers/"
+  },
+  {
+   "n": "62 · Foap",
+   "lane": "Not automatable",
+   "ai": "mixed",
+   "st": "open",
+   "route": "App-centric",
+   "auto": "🚨 APP-CENTRIC / MISSION = SHOOT-TO-BRIEF. Marketplace uploads are phone-app led; missions require new in-person capture to a brand brief",
+   "acct": "App",
+   "pay": "$5 per $10 marketplace sale (50%); missions $20–$150+ · Min ~$10 · PayPal",
+   "rules": "Not end-to-end browser-automatable for missions.",
+   "src": "https://moneyables.com/websites-that-pay-you-for-your-phone-photos-beginners-welcome/"
+  },
+  {
+   "n": "63 · Snapwire",
+   "lane": "Not automatable",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "App / brief-based",
+   "auto": "🚨 REQUIRES HUMAN CAPTURE TO BRIEF. Brief/challenge photography",
+   "acct": "Brief-based",
+   "pay": "Reported 50% marketplace / up to 100% on requests, $20–$150 per selected photo",
+   "rules": "Status unclear since 2022 StudioNow acquisition — verify it is still operating before investing time.",
+   "src": "https://rawly.app/blog/apps-that-pay-you-to-take-photos"
+  },
+  {
+   "n": "64 · EyeEm — CLOSED",
+   "lane": "Not automatable",
+   "ai": "mixed",
+   "st": "closed",
+   "route": "—",
+   "auto": "Closed Jan 16, 2026. Contributors were directed to Freepik. Do not start",
+   "acct": "Closed",
+   "pay": "—",
+   "rules": "Closed.",
+   "src": "https://rawly.app/blog/apps-that-pay-you-to-take-photos"
+  },
+  {
+   "n": "65 · GigWalk",
+   "lane": "Not automatable",
+   "ai": "no",
+   "st": "open",
+   "route": "App only — in-person",
+   "auto": "🚨 IN-PERSON ONLY. Retail audits/shelf photos at physical stores, GPS + in-app live capture mandatory (camera-roll uploads not accepted). Zero browser automation possible",
+   "acct": "App",
+   "pay": "$3–$100/gig · PayPal · $35 minimum in terms",
+   "rules": "In-person only.",
+   "src": "https://freelancesites.net/site/gigwalk"
+  },
+  {
+   "n": "66 · Field Agent",
+   "lane": "Not automatable",
+   "ai": "no",
+   "st": "open",
+   "route": "App only — in-person",
+   "auto": "🚨 IN-PERSON ONLY. Location jobs (price/inventory checks) via app at physical stores",
+   "acct": "App",
+   "pay": "$3–$20 location jobs",
+   "rules": "In-person only.",
+   "src": "https://becomingantoinette.com/get-paid-to-verify-information/"
+  },
+  {
+   "n": "67 · CGTrader",
+   "lane": "3D, fonts & other",
+   "ai": "yes",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload model + previews, metadata, price, publish — no application gate. 3D models",
+   "acct": "Open",
+   "pay": "55–80% by rolling-365-day sales (26 tiers, cut ~5pts Sep 2026), up to 85% via referral; 20-day hold, weekly Wed payouts via Hyperwallet/PayPal/Payoneer",
+   "rules": "AI models allowed, no ban found. Bot: no explicit ban found.",
+   "src": "https://voyager.so/blog/sell-3d-models"
+  },
+  {
+   "n": "68 · TurboSquid (Shutterstock)",
+   "lane": "3D, fonts & other",
+   "ai": "no",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, metadata, price, QC submit. 3D models",
+   "acct": "Open",
+   "pay": "40% base; 50–60% exclusive SquidGuild, up to 80% with affiliate stacking; monthly, PayPal/Payoneer, seller-set minimum, 60–90-day initial hold reported",
+   "rules": "AI-generated models not accepted. Bot: no explicit ban found.",
+   "src": "https://voyager.so/blog/sell-3d-models"
+  },
+  {
+   "n": "69 · Fab (Epic)",
+   "lane": "3D, fonts & other",
+   "ai": "yes",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, metadata, price, QC submit. 3D/game assets (successor to Sketchfab Store — Sketchfab Store itself closed Oct 2024, do not list separately)",
+   "acct": "Open",
+   "pay": "88% of sale (after deductions) · Min $100 reported · Monthly via Hyperwallet",
+   "rules": "AI allowed with “Created with AI” flag. Bot: no explicit ban found.",
+   "src": "https://www.wplegible.com/blog/best-platforms-to-sell-3d-models/"
+  },
+  {
+   "n": "70 · MyFonts (Monotype)",
+   "lane": "3D, fonts & other",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "After foundry approval — upload font files, ≥5 preview images, description/tags, prices. Fonts",
+   "acct": "Foundry application + font review; Monotype asks for your full public library",
+   "pay": "50% on MyFonts sales, 25% on Monotype Fonts subscription/enterprise channels",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://esidehustles.com/myfonts/"
+  },
+  {
+   "n": "71 · Fontspring",
+   "lane": "3D, fonts & other",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload fonts (OTF/TTF + webfonts normally required), previews, metadata, pricing. Fonts",
+   "acct": "Foundry application (sole designer / rights holder)",
+   "pay": "50% reported in 2026 guides (+35% bonus royalty on fonts <30 days old in one guide; older 70% claims appear stale — verify in agreement)",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://ecomm.design/how-to-sell-fonts-online/"
+  },
+  {
+   "n": "72 · OpenSea / NFT marketplaces",
+   "lane": "3D, fonts & other",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser + wallet",
+   "auto": "Mint/list via browser with a wallet — but the human must own/connect the crypto wallet and sign transactions; an agent holding wallet keys is a security red line, do not delegate seed phrases",
+   "acct": "Open with own wallet",
+   "pay": "OpenSea fee 1%, creator royalties optional for most collections (enforceable only for ERC-721C/1155C or post-Apr-2024 Studio contracts, cap 10%); volume down ~93% from peak per source; Blur and Foundation closed in 2026",
+   "rules": "Verdict in report: technically listable, economically weak, not recommended as a core lane.",
+   "src": "http://coinpaprika.com/education/best-nft-marketplaces-2026"
+  },
+  {
+   "n": "73 · DistroKid",
+   "lane": "Music distribution",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser + API partners",
+   "auto": "Upload tracks, metadata, cover art, release dates, split sheets; distribute to Spotify/Apple/TikTok/YouTube Content ID",
+   "acct": "Open; paid yearly plan; human tax/payout setup",
+   "pay": "Keep 100% of royalties on paid plans (platform reports); payouts via PayPal/bank, monthly after stores report",
+   "rules": "Original / licensed music only; AI music must follow store policies — several stores restrict fully AI-generated tracks, disclose and verify per release. Bot: no explicit ban found.",
+   "src": "https://distrokid.com"
+  },
+  {
+   "n": "74 · TuneCore",
+   "lane": "Music distribution",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, metadata, pricing tier, store selection, publish; optional publishing administration",
+   "acct": "Open; paid plans",
+   "pay": "100% royalties on current paid distribution plans (per TuneCore plan pages); store reporting lag applies",
+   "rules": "Rights required for all samples/covers (cover licences needed). Bot: no explicit ban found.",
+   "src": "https://www.tunecore.com"
+  },
+  {
+   "n": "75 · CD Baby",
+   "lane": "Music distribution",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload album/single, metadata, sync licensing opt-in, publish to stores + YouTube/Facebook monetisation",
+   "acct": "Open; per-release fee model",
+   "pay": "Artist keeps ~91% of download/stream revenue (CD Baby keeps ~9% reported); sync placements split per terms; weekly payouts after reporting, threshold applies",
+   "rules": "Pay-once model — no annual distribution fee. Bot: no explicit ban found.",
+   "src": "https://cdbaby.com"
+  },
+  {
+   "n": "76 · RouteNote",
+   "lane": "Music distribution",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, metadata, store selection, publish — free tier available",
+   "acct": "Open",
+   "pay": "Free tier: keep 85%; Premium: keep 100% for a fee (per RouteNote pricing); monthly PayPal after threshold",
+   "rules": "Moderation on free tier can be slower. Bot: no explicit ban found.",
+   "src": "https://routenote.com"
+  },
+  {
+   "n": "77 · LANDR Distribution & Select",
+   "lane": "Music distribution",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload mastered tracks (LANDR mastering in same account), metadata, release, samples marketplace options",
+   "acct": "Open; subscription tiers",
+   "pay": "Distribution royalty share varies by plan (Select keeps 100% reported); check plan page at signup",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.landr.com"
+  },
+  {
+   "n": "78 · Amuse",
+   "lane": "Music distribution",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser / app",
+   "auto": "Upload, metadata, release scheduling to major stores",
+   "acct": "Open; free + paid tiers have changed over time — verify current plan",
+   "pay": "Free tier historically kept 100% with slower release; paid tiers faster — verify current terms in account",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.amuse.io"
+  },
+  {
+   "n": "79 · BeatStars",
+   "lane": "Beats & sync",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser + API tools",
+   "auto": "Upload beats, set lease/exclusive prices, licences, tags, publish; instant delivery storefront",
+   "acct": "Open; free + Marketplace plans",
+   "pay": "Free plan commission on marketplace sales, paid plans reduce/ remove marketplace commission (per current pricing); instant PayPal/Stripe per sale model",
+   "rules": "You must own / licence all samples. Bot: no explicit ban found.",
+   "src": "https://www.beatstars.com"
+  },
+  {
+   "n": "80 · Airbit",
+   "lane": "Beats & sync",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload beats, licence terms, pricing, storefront publish",
+   "acct": "Open; subscription plans",
+   "pay": "Keep sale price minus plan/transaction terms (0% commission claimed on paid plans in marketing — verify in account)",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://airbit.com"
+  },
+  {
+   "n": "81 · Songtradr",
+   "lane": "Beats & sync",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload catalogue, metadata / tagging for sync briefs, submit to licensing opportunities",
+   "acct": "Open artist account; sync is curated by brief fit",
+   "pay": "Sync licence fees split per placement terms; distribution optional add-on",
+   "rules": "Sync is not guaranteed — brief matching matters. Bot: no explicit ban found.",
+   "src": "https://www.songtradr.com"
+  },
+  {
+   "n": "82 · YouTube Partner Program + Content ID",
+   "lane": "Video & creator",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Upload, metadata, captions, thumbnails, playlists, Content ID via distributor for music; ad revenue after YPP acceptance",
+   "acct": "Gate: 1,000 subs + 4,000 watch hrs or Shorts threshold, human channel ownership",
+   "pay": "55% of ad revenue for long-form (YouTube published share); Shorts 45%; monthly AdSense, $100 threshold",
+   "rules": "Reused / mass-produced content policy enforced in 2025-26 updates — original value required, AI must be disclosed where required. Bot: upload via official tools only.",
+   "src": "https://www.youtube.com/creators/partner-program"
+  },
+  {
+   "n": "83 · Rumble",
+   "lane": "Video & creator",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, metadata, licence choice (incl. Rumble licensing), publish",
+   "acct": "Open",
+   "pay": "Ad / licensing share per Rumble terms (creator share reported 60% for some licence types — verify in dashboard)",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://rumble.com"
+  },
+  {
+   "n": "84 · Odysee",
+   "lane": "Video & creator",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload / sync YouTube channel, metadata, publish",
+   "acct": "Open; crypto-linked tips system",
+   "pay": "Tips + creator rewards in platform credits — volatile, treat as secondary syndication only",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://odysee.com"
+  },
+  {
+   "n": "85 · Spotify for Creators — Podcasts",
+   "lane": "Audio & voice",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload episodes, metadata, distribution to Spotify + other apps, dynamic ad insertion where eligible",
+   "acct": "Open; monetisation eligibility varies by country / programme",
+   "pay": "Ads / subscriptions share per Spotify programme terms in dashboard; no fixed public % for all creators",
+   "rules": "Human-hosted shows perform the trust work; AI-voiced podcasts face platform disclosure rules — verify. Bot: no explicit ban found.",
+   "src": "https://creators.spotify.com"
+  },
+  {
+   "n": "86 · RedCircle",
+   "lane": "Audio & voice",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Host / distribute podcast, cross-promotions, ad marketplace opt-in, donations",
+   "acct": "Open; free hosting tier reported",
+   "pay": "Ad marketplace + tips; revenue share per campaign in dashboard",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://redcircle.com"
+  },
+  {
+   "n": "87 · Udemy",
+   "lane": "Courses & communities",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload course videos, curriculum, pricing tier, publish after QC; marketplace brings students",
+   "acct": "Open instructor account; human ID/tax for payouts",
+   "pay": "37% of net on marketplace sales, 97% on instructor-coupon / referral sales (Udemy published model); monthly PayPal/Payoneer",
+   "rules": "AI-generated course content must be disclosed and meet quality policy — low-effort mass courses are removed. Bot: no explicit ban found.",
+   "src": "https://www.udemy.com"
+  },
+  {
+   "n": "88 · Skillshare",
+   "lane": "Courses & communities",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload classes, projects, metadata, publish",
+   "acct": "Open teacher account",
+   "pay": "Royalty pool based on minutes watched + referrals; monthly; rate per minute varies monthly (no fixed %)",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.skillshare.com/teach"
+  },
+  {
+   "n": "89 · Teachable",
+   "lane": "Courses & communities",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Build course, upload lessons, pricing, checkout, publish — own storefront",
+   "acct": "Open; paid plans (transaction fees on lower tiers)",
+   "pay": "Keep sale price minus plan transaction fee + processor fees; payouts to your bank/Stripe per plan",
+   "rules": "No marketplace traffic — you bring buyers. Bot: no explicit ban found.",
+   "src": "https://teachable.com"
+  },
+  {
+   "n": "90 · Thinkific",
+   "lane": "Courses & communities",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Build course / community, upload, pricing, publish",
+   "acct": "Open; free + paid plans",
+   "pay": "0% transaction fee on paid plans marketed; processor fees apply; instant via Stripe/PayPal depending on plan",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.thinkific.com"
+  },
+  {
+   "n": "91 · Podia",
+   "lane": "Courses & communities",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Courses, downloads, webinars, community in one storefront; upload + price + publish",
+   "acct": "Open; paid plans",
+   "pay": "Plan transaction fee varies (0% on higher tiers marketed); Stripe payouts",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.podia.com"
+  },
+  {
+   "n": "92 · Whop",
+   "lane": "Courses & communities",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Create digital product / community, upload files, set price / subscription, publish to Whop marketplace + own page",
+   "acct": "Open",
+   "pay": "Platform fee per sale (reported ~3% + processing in marketing — verify in dashboard); payouts via bank",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://whop.com"
+  },
+  {
+   "n": "93 · Skool",
+   "lane": "Courses & communities",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Create community, courses, calendar, subscription pricing — engagement is human-led",
+   "acct": "Paid host subscription",
+   "pay": "Keep subscription revenue minus Skool fee + processing (per current pricing)",
+   "rules": "⚠️ Community needs real human presence to retain members — not fully hands-off. Bot: no explicit ban found.",
+   "src": "https://www.skool.com"
+  },
+  {
+   "n": "94 · Patreon",
+   "lane": "Courses & communities",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Create tiers, posts, digital products in Patreon Shop, publish",
+   "acct": "Open; human tax/payout",
+   "pay": "Platform fee varies by plan / product type (Shop sales have lower fee reported); monthly payouts, threshold applies",
+   "rules": "Requires audience trust — automation can post, not build loyalty. Bot: no explicit ban found.",
+   "src": "https://www.patreon.com"
+  },
+  {
+   "n": "95 · Buy Me a Coffee",
+   "lane": "Courses & communities",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Create shop items, memberships, posts, publish",
+   "acct": "Open; Stripe/PayPal",
+   "pay": "5% platform fee reported + processing; payouts to bank",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://buymeacoffee.com"
+  },
+  {
+   "n": "96 · Ghost (Pro / self-hosted)",
+   "lane": "Writing",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Publish newsletters / site, paid subscriptions via Stripe, metadata",
+   "acct": "Open; Ghost(Pro) paid hosting or self-host",
+   "pay": "0% transaction fee from Ghost (Stripe fees only) on Ghost(Pro) marketing; you keep subscription revenue",
+   "rules": "Audience is yours — no marketplace discovery. Bot: no explicit ban found.",
+   "src": "https://ghost.org"
+  },
+  {
+   "n": "97 · beehiiv",
+   "lane": "Writing",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Publish newsletter, paid subs, ad network / Boosts opt-in, referral programme",
+   "acct": "Open; free + paid tiers",
+   "pay": "Paid subs minus beehiiv fee by tier + Stripe; ad network payouts per campaign",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.beehiiv.com"
+  },
+  {
+   "n": "98 · Kit (ConvertKit) Creator Network",
+   "lane": "Writing",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Publish newsletter, paid recommendations, digital products, automations",
+   "acct": "Open; free + paid tiers",
+   "pay": "Digital product / paid newsletter fees by plan + processing; recommendation earnings per campaign",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://kit.com"
+  },
+  {
+   "n": "99 · Framer Templates",
+   "lane": "Templates & themes",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Submit template, preview, pricing, publish to Framer Marketplace after review",
+   "acct": "Creator application / review",
+   "pay": "Creator share per Framer Marketplace terms (reported majority share to creator — verify in creator dashboard)",
+   "rules": "Quality review is real — one polished template beats 20 thin ones. Bot: no explicit ban found.",
+   "src": "https://www.framer.com/marketplace/templates"
+  },
+  {
+   "n": "100 · Webflow Templates",
+   "lane": "Templates & themes",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Submit template, documentation, pricing, publish after Webflow review",
+   "acct": "Designer application",
+   "pay": "80% of sale for exclusive / 60% non-exclusive reported in Webflow template terms — verify current agreement",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://webflow.com/templates"
+  },
+  {
+   "n": "101 · TemplateMonster",
+   "lane": "Templates & themes",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload themes/templates/plugins, metadata, pricing support, publish after review",
+   "acct": "Open author account + review",
+   "pay": "Commission varies by exclusivity / level (author programme tiers in dashboard)",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.templatemonster.com"
+  },
+  {
+   "n": "102 · Blender Market / Superhive",
+   "lane": "3D, fonts & other",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload Blender models/add-ons/materials, previews, pricing, publish",
+   "acct": "Open creator account",
+   "pay": "Creator keeps majority share (tiered, up to ~95% with Superhive terms reported — verify in account); monthly payouts",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://superhivemarket.com"
+  },
+  {
+   "n": "103 · Unity Asset Store",
+   "lane": "3D, fonts & other",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser + Unity Publisher portal",
+   "auto": "Package assets, upload via Publisher portal, metadata, pricing, submit for review",
+   "acct": "Open publisher account; human tax",
+   "pay": "70% of net sale price (Unity published publisher share); monthly after $ threshold",
+   "rules": "AI content disclosure required per Unity policy updates — verify. Bot: no explicit ban found.",
+   "src": "https://assetstore.unity.com"
+  },
+  {
+   "n": "104 · Cults3D",
+   "lane": "3D, fonts & other",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload printable STL/3MF, photos/renders, pricing (paid or free), publish",
+   "acct": "Open",
+   "pay": "Creator share on paid designs (reported ~80% after fees in creator terms — verify); PayPal payouts",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://cults3d.com"
+  },
+  {
+   "n": "105 · MyMiniFactory",
+   "lane": "3D, fonts & other",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload printable models, storefront, Tribes subscriptions, publish",
+   "acct": "Open store",
+   "pay": "Store sale share + Tribes subscription share per creator terms in dashboard",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.myminifactory.com"
+  },
+  {
+   "n": "106 · Thangs",
+   "lane": "3D, fonts & other",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload 3D models, memberships / paid files, publish with geometric search discovery",
+   "acct": "Open",
+   "pay": "Paid model / membership share per creator terms — verify in account",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://thangs.com"
+  },
+  {
+   "n": "107 · ElevenLabs Voice Library",
+   "lane": "Audio & voice",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Enrol a cloned voice (human owner records verification), set terms, earn when others use the voice in ElevenLabs — owner controls categories",
+   "acct": "Open to eligible creators; human voice owner must enrol and verify — never enrol someone else's voice",
+   "pay": "Paid per character / use generated by your voice per Voice Library terms in dashboard; rate varies by voice demand",
+   "rules": "🚨 Consent is everything: only your own voice, with explicit opt-in. Bot: enrolment is human-only.",
+   "src": "https://elevenlabs.io/voice-library"
+  },
+  {
+   "n": "108 · Findaway Voices (Spotify)",
+   "lane": "Audio & voice",
+   "ai": "no",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload finished audiobook, metadata, distribute to Spotify, Apple, libraries, 40+ retailers; casting marketplace for narrators",
+   "acct": "Open author/publisher account",
+   "pay": "80% of royalties received reported for direct distribution (Findaway published model historically) — verify current terms; monthly reporting",
+   "rules": "Human narration required (same rule as ACX for most retailers). Bot: no explicit ban found.",
+   "src": "https://findawayvoices.com"
+  },
+  {
+   "n": "109 · BookVault",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser + integrations",
+   "auto": "Upload print files, metadata, sell direct / distribute, print-on-demand fulfilment (no stock)",
+   "acct": "Open",
+   "pay": "Keep sale price minus print + fulfilment cost on direct sales; retail distribution terms per channel",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://bookvault.app"
+  },
+  {
+   "n": "110 · PublishDrive",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload ebook/audiobook, metadata, distribute to 400+ stores incl. Amazon, Apple, Google, libraries",
+   "acct": "Open; subscription / royalty-share plans",
+   "pay": "Keep 100% royalties on subscription plans marketed (plan fee applies) — verify plan at signup",
+   "rules": "Alternative to D2D if you want one dashboard incl. Amazon. Bot: no explicit ban found.",
+   "src": "https://publishdrive.com"
+  },
+  {
+   "n": "111 · StreetLib",
+   "lane": "Digital products & books",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload, metadata, distribute ebooks/audiobooks/print to global stores & libraries",
+   "acct": "Open",
+   "pay": "Royalty share per channel in dashboard (aggregator commission applies)",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://www.streetlib.com"
+  },
+  {
+   "n": "112 · ArrangeMe (Hal Leonard)",
+   "lane": "Audio & voice",
+   "ai": "no",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Arrange / compose sheet music, upload notation, metadata, publish to Sheet Music Direct / Sheet Music Plus catalogue",
+   "acct": "Open arranger account",
+   "pay": "10% royalty on ArrangeMe sales reported in programme terms (covers licensing for copyrighted arrangements); originals via SMP Press differ — verify per product",
+   "rules": "This is the legal route for arrangements of copyrighted songs. Bot: no explicit ban found.",
+   "src": "https://www.arrangeme.com"
+  },
+  {
+   "n": "113 · Canva Creators",
+   "lane": "Stock",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser",
+   "auto": "Submit elements/templates, metadata, publish into Canva library after approval",
+   "acct": "Application / invite periods — Canva opens intakes periodically",
+   "pay": "Royalty pool share based on usage / exports (Canva creator terms); monthly after threshold",
+   "rules": "AI elements policy evolving — check current creator terms before submitting AI work. Bot: no explicit ban found.",
+   "src": "https://www.canva.com/creators"
+  },
+  {
+   "n": "114 · Jukin Media / ViralHog — Video Licensing",
+   "lane": "Video & creator",
+   "ai": "no",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Submit original viral / funny / real-life clips you shot, metadata, licensing team sells to TV / brands / publishers",
+   "acct": "Open submission; human must own the clip",
+   "pay": "Revenue share per licence sale (split in agreement when clip is accepted — commonly reported 50/50 style splits, verify your agreement)",
+   "rules": "Only clips you personally shot with rights to license. Bot: no explicit ban found.",
+   "src": "https://www.jukinmedia.com"
+  },
+  {
+   "n": "115 · Fourthwall",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser + API / integrations",
+   "auto": "Create products, upload designs, pricing, publish to own shop + YouTube/TikTok shop integrations",
+   "acct": "Open; no monthly fee marketed",
+   "pay": "Keep price minus product/fulfilment cost; payouts via Stripe/PayPal per dashboard",
+   "rules": "Strong modern alternative to Spring (closed). Bot: no explicit ban found.",
+   "src": "https://fourthwall.com"
+  },
+  {
+   "n": "116 · Gelato",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "API + browser",
+   "auto": "Create products via API, publish to Etsy/Shopify/Woo etc., global local printing in 30+ countries",
+   "acct": "Open",
+   "pay": "Keep store price minus Gelato product/shipping cost; paid by storefront",
+   "rules": "API use supported. Compare print quality/shipping per product vs Printify/Printful.",
+   "src": "https://www.gelato.com"
+  },
+  {
+   "n": "117 · Teemill",
+   "lane": "Print-on-demand",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload designs, create products, publish to Teemill store; organic / circular supply chain angle",
+   "acct": "Open",
+   "pay": "Profit per product shown in builder (price minus cost); monthly payouts after threshold",
+   "rules": "Bot: no explicit ban found.",
+   "src": "https://teemill.com"
+  },
+  {
+   "n": "118 · Darkroom",
+   "lane": "Print-on-demand",
+   "ai": "no",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Upload photos, set print prices, publish own print store — fulfilment handled",
+   "acct": "Open photographer store",
+   "pay": "Keep markup over lab cost (you set retail); payouts via Stripe per terms",
+   "rules": "For real photography prints — pairs with Photo Stack. Bot: no explicit ban found.",
+   "src": "https://darkroom.com"
+  },
+  {
+   "n": "119 · Defined.ai / Datarade — Dataset Marketplaces",
+   "lane": "Data & datasets",
+   "ai": "mixed",
+   "st": "gate",
+   "route": "Browser / enquiry",
+   "auto": "List / pitch datasets (images, audio, text) for AI training buyers; licensing negotiated per deal",
+   "acct": "Application / B2B enquiry; rights audit is human work",
+   "pay": "Per-deal licence fees — no public rate card; negotiate, get terms in writing",
+   "rules": "🚨 High caution: only license data you fully own, with model releases where needed. Dataset licences can be broad — legal review advised before any deal. Bot: no explicit ban found.",
+   "src": "https://datarade.ai"
+  },
+  {
+   "n": "120 · Notion Template Galleries (via Gumroad/Payhip)",
+   "lane": "Templates & themes",
+   "ai": "mixed",
+   "st": "open",
+   "route": "Browser",
+   "auto": "Build Notion template, duplicate link as product, list on Gumroad/Payhip + submit to free galleries for discovery",
+   "acct": "Open (uses Gumroad/Payhip account)",
+   "pay": "Same as host store (Gumroad 10%+$0.50 direct / Payhip 5% free tier) — galleries are discovery, not the till",
+   "rules": "Bot: no explicit ban found. Sell systems you actually use (resale trackers, listing checklists) — lived templates sell.",
+   "src": "https://www.notion.com/templates"
+  }
+ ],
+ "pathways": [
+  {
+   "title": "📸 1. Photo Stack — your Dreamstime pipeline, ×6",
+   "steps": [
+    "Shoot / generate once, keep the master + keywords in a spreadsheet",
+    "Dreamstime (baseline) → Adobe Stock via SFTP+CSV → 123RF (when reopened) → Freepik → Vecteezy → Canva Creators",
+    "Prints from the same files: Fine Art America + Darkroom",
+    "Never send AI files to Shutterstock, Alamy, Pond5 or Getty — they ban it"
+   ],
+   "earn": "Why it wins: Same upload batch, 5–7 royalty streams. Adobe + Dreamstime are the AI-safe core."
+  },
+  {
+   "title": "🎬 2. Video Syndication Stack",
+   "steps": [
+    "Export one master clip set with titles + 20–49 keywords",
+    "BlackBox first — one upload forwards to 8 agencies",
+    "Add Pond5 direct (you set price) + Adobe Stock video (35%)",
+    "Repurpose vertical cuts to Rumble + YouTube for ad / Content ID revenue"
+   ],
+   "earn": "Best for: drone, nature, La Grange / Kentucky B-roll, timelapse. BlackBox min payout is only $10."
+  },
+  {
+   "title": "📚 3. Book Empire Stack",
+   "steps": [
+    "One manuscript → KDP ebook + paperback (70% in $2.99–$12.99 band)",
+    "Same files → Draft2Digital for Apple, Kobo, B&N, libraries",
+    "Print distribution → IngramSpark + BookVault for special editions",
+    "Audio → Findaway Voices / ACX with a human narrator",
+    "Workbook / journal spin-offs → Gumroad + Etsy (human-reviewed)"
+   ],
+   "earn": "No audience needed to start. Amazon + libraries bring the buyers."
+  },
+  {
+   "title": "🎵 4. Music Money Loop",
+   "steps": [
+    "Distribute tracks via DistroKid or TuneCore → Spotify, Apple, TikTok, YouTube Content ID",
+    "Beats → BeatStars + Airbit (leases + exclusives, you set prices)",
+    "Sync / stock → Pond5 Audio + Songtradr",
+    "Sheet music from the same compositions → ArrangeMe / Musicnotes"
+   ],
+   "earn": "Four different buyers for the same song: streamers, rappers, video creators, and musicians."
+  },
+  {
+   "title": "🎨 5. Design Everywhere Stack",
+   "steps": [
+    "One design pack → Creative Fabrica + Design Bundles + Creative Market",
+    "Templates → Framer, Webflow, TemplateMonster",
+    "Single designs → TeePublic + Threadless + Displate (not Redbubble automation)",
+    "Print-on-demand at scale → Printify API + Fourthwall + Gelato"
+   ],
+   "earn": "Creative Fabrica pays per download, Creative Market pays per sale — run both."
+  },
+  {
+   "title": "🧠 6. Knowledge Products Stack",
+   "steps": [
+    "Record / write once → Udemy + Skillshare (they bring students)",
+    "Same course → Teachable / Podia / Thinkific (you keep more, you bring traffic)",
+    "Lead magnet + mini-products → Gumroad + Payhip + Stan Store",
+    "Community upsell → Whop / Skool / Patreon"
+   ],
+   "earn": "Marketplaces first for discovery, own store second for margin."
+  },
+  {
+   "title": "🧊 7. 3D & Game Asset Stack",
+   "steps": [
+    "One model → CGTrader + Fab (Epic) + TurboSquid (non-AI only)",
+    "Game-ready versions → Unity Asset Store + Blender Market / Superhive",
+    "Printable versions → Cults3D + MyMiniFactory + Thangs"
+   ],
+   "earn": "Same mesh, three buyer types: renderers, game devs, and 3D-printer owners."
+  },
+  {
+   "title": "✍️ 8. Writing Compounding Stack",
+   "steps": [
+    "Article → Medium Partner + Vocal (pay per read, different pools)",
+    "Repurpose into newsletter → Substack / Beehiiv / Ghost",
+    "Bundle best posts → KDP book + Gumroad PDF",
+    "Support / membership layer → Patreon + Buy Me a Coffee + Ko-fi"
+   ],
+   "earn": "Every article should earn in at least 2 places on day one."
+  },
+  {
+   "title": "🎙️ 9. Voice & Audio Stack",
+   "steps": [
+    "Human narration → ACX (Audible) + Findaway (Spotify + libraries)",
+    "If you license a cloned voice → ElevenLabs Voice Library (you control uses, earn per use — never share raw credentials)",
+    "Podcast feed → Spotify for Creators + RedCircle for ads / distribution"
+   ],
+   "earn": "Voice is the one lane Muse cannot fake — a human voice is the moat."
+  },
+  {
+   "title": "💾 10. Data & Template Stack — newest lane",
+   "steps": [
+    "Clean datasets / photo datasets → Wirestock Dataset Deals + Defined.ai / Datarade enquiries",
+    "Notion / spreadsheet templates → Gumroad + Notion galleries",
+    "Prompts / workflows (where allowed, not on Etsy) → Gumroad + Whop",
+    "BlackBox — $10 min",
+    "TeePublic — monthly, no pricing work",
+    "Gumroad direct — but $100 payout min, so pair with Ko-fi / Payhip (instant)",
+    "BeatStars — instant-ish beat leases",
+    "Adobe Stock + Dreamstime",
+    "KDP + Draft2Digital",
+    "DistroKid (keep songs live yearly)",
+    "CGTrader + Fab",
+    "Adobe Stock, Dreamstime, Vecteezy, Freepik",
+    "Creative Fabrica / Creative Market (disclose)",
+    "Fab (flag “Created with AI”), CGTrader",
+    "Never: Shutterstock, Pond5, Alamy, Getty",
+    "Amazon KDP, Udemy, Skillshare",
+    "Adobe Stock, Pond5, CGTrader",
+    "Unity Asset Store, Blender Market",
+    "ArrangeMe sheet music",
+    "Creative Fabrica + Design Bundles",
+    "TeePublic + Threadless + Fourthwall",
+    "Printify API → your own store",
+    "Displate for poster-style work",
+    "Resale playbook → Gumroad + KDP",
+    "Mini-course → Udemy + Skillshare",
+    "Templates (pricing sheets, listing checklists) → Payhip",
+    "Community → Whop",
+    "Design By Humans and Cotton Bureau current royalty/payout rates — no usable Dec 2026 source found.",
+    "Printful's official API scope/rates for product creation (Printify's API was verified via its developer docs; Printful's was only described second-hand).",
+    "500px licensing rate conflict: ~30% (2026 guides) vs 30–60% (older guides).",
+    "ACX 2026 royalty model conflict: legacy 40%/25% vs reported new 50%/30% — check ACX dashboard.",
+    "NewsBreak per-view rates (unpublished; reports vary $1–$12 / 1,000 views).",
+    "Design Bundles exact rate within 50–75% and payout minimum (terms behind login).",
+    "Fontspring rate conflict: 50% (2026 guides) vs legacy 70% claims.",
+    "Snapwire operating status post-StudioNow acquisition.",
+    "For most platforms, whether terms expressly forbid a user-authorised agent operating the user's own account — only Redbubble and Etsy had explicit automation language in sources found.",
+    "No platform was tested with a live upload; all figures are index-sourced, several from secondary guides quoting official pages in Dec 2026."
+   ],
+   "earn": "High caution lane: read licences. Dataset deals can be broad and hard to reverse."
+  }
+ ],
+ "compare": [
+  {
+   "lane": "Music distribution",
+   "option": "DistroKid",
+   "keep": "100% royalties (plan fee yearly)",
+   "best": "Volume, speed, Content ID",
+   "watch": "Annual fee — songs removed if you lapse on some plans"
+  },
+  {
+   "lane": "Music distribution",
+   "option": "TuneCore",
+   "keep": "100% on paid plans",
+   "best": "Publishing add-ons",
+   "watch": "Per-release / yearly pricing varies by plan"
+  },
+  {
+   "lane": "Music distribution",
+   "option": "CD Baby",
+   "keep": "~91% (commission model)",
+   "best": "Pay once, no annual fee, sync licensing",
+   "watch": "Slower, commission forever"
+  },
+  {
+   "lane": "Music distribution",
+   "option": "RouteNote",
+   "keep": "85% free tier / 100% premium",
+   "best": "$0 to start",
+   "watch": "Review times on free tier"
+  },
+  {
+   "lane": "Books",
+   "option": "KDP",
+   "keep": "70% ebook in band",
+   "best": "Amazon traffic",
+   "watch": "Select = exclusivity if you opt in"
+  },
+  {
+   "lane": "Books",
+   "option": "Draft2Digital",
+   "keep": "~60% of list",
+   "best": "Everywhere except Amazon in one upload",
+   "watch": "$20 activation for new accounts"
+  },
+  {
+   "lane": "Books",
+   "option": "IngramSpark",
+   "keep": "List minus discount & print",
+   "best": "Bookstores & libraries wholesale",
+   "watch": "Metadata precision matters"
+  },
+  {
+   "lane": "POD fulfilment",
+   "option": "Printify",
+   "keep": "Sale price minus cost",
+   "best": "Official API — most automatable",
+   "watch": "Needs a storefront"
+  },
+  {
+   "lane": "POD fulfilment",
+   "option": "Printful / Gelato",
+   "keep": "Sale price minus fulfilment",
+   "best": "Quality / global print network",
+   "watch": "Compare shipping per product"
+  },
+  {
+   "lane": "Video stock",
+   "option": "BlackBox",
+   "keep": "85% of net royalties",
+   "best": "1 upload → 8 agencies",
+   "watch": "Video only, weekly caps"
+  }
+ ],
+ "stacks": [
+  {
+   "title": "Fastest first $100",
+   "desc": "Lowest payout thresholds + no audience needed.",
+   "items": [
+    "BlackBox — $10 min",
+    "TeePublic — monthly, no pricing work",
+    "Gumroad direct — but $100 payout min, so pair with Ko-fi / Payhip (instant)",
+    "BeatStars — instant-ish beat leases"
+   ]
+  },
+  {
+   "title": "Most passive after setup",
+   "desc": "Upload once, forget for months.",
+   "items": [
+    "Adobe Stock + Dreamstime",
+    "KDP + Draft2Digital",
+    "DistroKid (keep songs live yearly)",
+    "CGTrader + Fab"
+   ]
+  },
+  {
+   "title": "Best for AI-made content",
+   "desc": "Only where AI is explicitly allowed & labelled.",
+   "items": [
+    "Adobe Stock, Dreamstime, Vecteezy, Freepik",
+    "Creative Fabrica / Creative Market (disclose)",
+    "Fab (flag “Created with AI”), CGTrader",
+    "Never: Shutterstock, Pond5, Alamy, Getty"
+   ]
+  },
+  {
+   "title": "Best with no audience",
+   "desc": "Platform brings the buyers.",
+   "items": [
+    "Amazon KDP, Udemy, Skillshare",
+    "Adobe Stock, Pond5, CGTrader",
+    "Unity Asset Store, Blender Market",
+    "ArrangeMe sheet music"
+   ]
+  },
+  {
+   "title": "Best if you have designs",
+   "desc": "For Soul Conception art & motifs.",
+   "items": [
+    "Creative Fabrica + Design Bundles",
+    "TeePublic + Threadless + Fourthwall",
+    "Printify API → your own store",
+    "Displate for poster-style work"
+   ]
+  },
+  {
+   "title": "Best if you have knowledge",
+   "desc": "Turn what you know about resale into products.",
+   "items": [
+    "Resale playbook → Gumroad + KDP",
+    "Mini-course → Udemy + Skillshare",
+    "Templates (pricing sheets, listing checklists) → Payhip",
+    "Community → Whop",
+    "Design By Humans and Cotton Bureau current royalty/payout rates — no usable Dec 2026 source found.",
+    "Printful's official API scope/rates for product creation (Printify's API was verified via its developer docs; Printful's was only described second-hand).",
+    "500px licensing rate conflict: ~30% (2026 guides) vs 30–60% (older guides).",
+    "ACX 2026 royalty model conflict: legacy 40%/25% vs reported new 50%/30% — check ACX dashboard.",
+    "NewsBreak per-view rates (unpublished; reports vary $1–$12 / 1,000 views).",
+    "Design Bundles exact rate within 50–75% and payout minimum (terms behind login).",
+    "Fontspring rate conflict: 50% (2026 guides) vs legacy 70% claims.",
+    "Snapwire operating status post-StudioNow acquisition.",
+    "For most platforms, whether terms expressly forbid a user-authorised agent operating the user's own account — only Redbubble and Etsy had explicit automation language in sources found.",
+    "No platform was tested with a live upload; all figures are index-sourced, several from secondary guides quoting official pages in Dec 2026."
+   ]
+  }
+ ]
+}
